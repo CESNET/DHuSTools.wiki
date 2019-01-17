@@ -1,6 +1,6 @@
 # Reporting Synchronizer Configuration
 
-The `report-syncers.sh` script is a simple tool that collects OData Synchronizer configuration from multipla instances of DHuS, puts them in a table and uploads them to an online site.
+The `report-syncers.sh` script is a simple tool that collects OData Synchronizer configuration from multiple instances of DHuS, puts them in a table and uploads them to an online site.
 
 ## Principles
 
