@@ -14,7 +14,7 @@ The tool works in three stages:
 
 ## Running
 
-The tool is intended to be run regularly by `cron`. Proper attributes must be passed, either from command line options or form a configuration file. The latest output of the script is stored (default path is `/var/tmp/report-syncers/`) and updates are only uploaded if the new version differs from the previously stored one. A typical `crontab` line will look like this:
+The tool is intended to be run regularly by `cron`. Proper attributes must be passed, either from command line options or from a configuration file. The latest output of the script is stored (default path is `/var/tmp/report-syncers/`) and updates are only uploaded if the new version differs from the previously stored one. A typical `crontab` line will look like this:
 
 ```
 35 * * * * cd ~/DHuSTools;git pull;./report-syncers.sh || true
