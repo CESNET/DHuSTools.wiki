@@ -38,7 +38,7 @@ There are four things you MUST configure before you can hope the script will wor
 
 * You need an **account in all DHuS instances** you want to monitor. The account must have _System Manager_ right, otherwise it won't be able to even read the synchronizer configuration. The best way to configure access is with a `.netrc` file.
 
-* You need to provide a **list of DHuS instances** to monitor. This comes as a separate file with paths to the `synchronizers?` query, one par line. The default location for the file is `./.remote_syncers`, i.e., it is expected in the local directory where the script runs. This is an example of a remotes list file:
+* You need to provide a **list of DHuS instances** to monitor. This comes as a separate file with paths to the `synchronizers?` query, one per line. The default location for the file is `./.remote_syncers`, i.e., it is expected in the local directory where the script runs. This is an example of a remotes list file:
 
 ```
 https://be1.dhr.cesnet.cz/dhus/odata/v1/Synchronizers?
