@@ -53,7 +53,20 @@ https://copernicus.serco.eu/jira-osf/rest/api/2/issue/CRDR-20/comment
 
 ### How to Configure
 
-1. Your logon details for DHuS and Jira MUST go to `.netrc`.
+1. Your logon details for DHuS and Jira MUST go to `.netrc`. It is a standard UNIX config file, amply documented with [`man` pages](https://man.cx/netrc(4)). Internet utilities such as `curl` look for the file at `$HOME/.netrc`. Please refer to documentation for full syntax. For simple use follow the following example:
+``` netrc
+machine relay1.example.com
+login monitoring
+password [Edited]
+
+machine relay2.example.com
+login monitoring
+password [Edited]
+
+machine copernicus.serco.eu
+login XX_relay_user
+password [Edited]
+```
 2. The list of your DHuS instances MUST go in a separate file. Use either the default name and location (`./.remote_syncers`) or specify your own.
 3. The Jira issue URL must be specified either with option `-j`, or through a config file
 4. Other runtime options may be specified from command line, and even more can be influenced if you use a config file. Find a [blank config file](https://github.com/CESNET/DHuSTools/blob/master/report-syncers.conf) alongside the [`report-syncers.sh` script](https://github.com/CESNET/DHuSTools/blob/master/report-syncers.sh) if you install from [GitHub](https://github.com/CESNET/DHuSTools). The configuration file may be located either in `/etc/report-syncers.conf`, or in `~/.report-syncers.conf`, or in any non-standard location specified with option `-c`.
