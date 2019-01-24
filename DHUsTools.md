@@ -5,3 +5,4 @@ The purpose of this wiki is not to give an exhaustive information on all the too
 Enough said! Please make your pick:
 
 * [report-syncers.sh](report-syncers.md)
+* [check-manifest.sh](check-manifest.md)
