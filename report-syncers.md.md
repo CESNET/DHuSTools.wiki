@@ -67,7 +67,7 @@ machine copernicus.serco.eu
 login XX_relay_user
 password [Edited]
 ```
-2. The list of your DHuS instances MUST go in a separate file. Use either the default name and location (`./.remote_syncers`) or specify your own.
+2. The list of your DHuS instances MUST go in a separate file. Use either the default name and location (`./.remote_syncers` relative to where you run the script from) or specify your own.
 3. The Jira issue URL must be specified either with option `-j`, or through a config file
 4. Other runtime options may be specified from command line, and even more can be influenced if you use a config file. Find a [blank config file](https://github.com/CESNET/DHuSTools/blob/master/report-syncers.conf) alongside the [`report-syncers.sh` script](https://github.com/CESNET/DHuSTools/blob/master/report-syncers.sh) if you install from [GitHub](https://github.com/CESNET/DHuSTools). The configuration file may be located either in `/etc/report-syncers.conf`, or in `~/.report-syncers.conf`, or in any non-standard location specified with option `-c`.
 
