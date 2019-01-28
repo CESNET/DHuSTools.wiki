@@ -28,7 +28,7 @@ The tool is intended to be run regularly by `cron`. Proper attributes must be pa
 ```
 35 * * * * cd ~/DHuSTools;git pull;./report-syncers.sh || true
 ```
-This will check for synchronizer configuration changes every hour.
+This will check for synchronizer configuration changes every hour at the 35th minute.
 
 ## Configuration
 
@@ -47,7 +47,7 @@ https://be2.dhr.cesnet.cz/dhus/odata/v1/Synchronizers?
 * You need to specify the **target Jira issue** API by URL. The issue must already exist! For example:
 
 ```
-https://copernicus.serco.eu/jira-osf/rest/api/2/issue/CRDR-20/comment
+https://copernicus.serco.eu/jira-osf/rest/api/2/issue/EDR-99/comment
 ```
 * You need to **configure Jira access**, which is best done with he `.netrc` file.
 
