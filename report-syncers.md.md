@@ -49,7 +49,7 @@ https://be2.dhr.cesnet.cz/dhus/odata/v1/Synchronizers?
 ```
 https://copernicus.serco.eu/jira-osf/rest/api/2/issue/EDR-99/comment
 ```
-* You need to **configure Jira access**, which is best done with he `.netrc` file.
+* You need to **configure Jira access**, which is best done with the `.netrc` file.
 
 ### How to Configure
 
